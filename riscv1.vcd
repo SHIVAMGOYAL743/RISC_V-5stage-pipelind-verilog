@@ -1,0 +1,749 @@
+$date
+	Wed Jun 24 22:29:02 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module testBench1 $end
+$var reg 1 ! clk $end
+$var reg 1 " reset $end
+$scope module R1 $end
+$var wire 1 ! clk $end
+$var wire 1 " reset $end
+$var reg 2 # ALUOpID [1:0] $end
+$var reg 1 $ ALUSrcID $end
+$var reg 1 % ALUSrc_ID_EX $end
+$var reg 3 & ALU_controllerID [2:0] $end
+$var reg 3 ' ALU_controller_ID_EX [2:0] $end
+$var reg 64 ( ALU_in2EX [63:0] $end
+$var reg 64 ) ALUresultEX [63:0] $end
+$var reg 64 * ALUresult_EX_MEM [63:0] $end
+$var reg 64 + ALUresult_MEM_WB [63:0] $end
+$var reg 1 , BranchID $end
+$var reg 1 - Branch_EX_MEM $end
+$var reg 1 . Branch_ID_EX $end
+$var reg 32 / INS_IF_ID [31:0] $end
+$var reg 2 0 ImmSelID [1:0] $end
+$var reg 64 1 Imm_ID [63:0] $end
+$var reg 64 2 Imm_ID_EX [63:0] $end
+$var reg 1 3 MemReadID $end
+$var reg 1 4 MemRead_EX_MEM $end
+$var reg 1 5 MemRead_ID_EX $end
+$var reg 1 6 MemToRegID $end
+$var reg 1 7 MemToReg_EX_MEM $end
+$var reg 1 8 MemToReg_ID_EX $end
+$var reg 1 9 MemToReg_MEM_WB $end
+$var reg 1 : MemWriteID $end
+$var reg 1 ; MemWrite_EX_MEM $end
+$var reg 1 < MemWrite_ID_EX $end
+$var reg 64 = PC [63:0] $end
+$var reg 1 > PCSrc $end
+$var reg 64 ? PC_ID_EX [63:0] $end
+$var reg 64 @ PC_IF_ID [63:0] $end
+$var reg 1 A RegWriteID $end
+$var reg 1 B RegWrite_EX_MEM $end
+$var reg 1 C RegWrite_ID_EX $end
+$var reg 1 D RegWrite_MEM_WB $end
+$var reg 64 E bradd_EX_MEM [63:0] $end
+$var reg 64 F branch_add_EX [63:0] $end
+$var reg 5 G rd_EX_MEM [4:0] $end
+$var reg 5 H rd_ID_EX [4:0] $end
+$var reg 5 I rd_MEM_WB [4:0] $end
+$var reg 64 J readdata1 [63:0] $end
+$var reg 64 K readdata2 [63:0] $end
+$var reg 64 L readdataM [63:0] $end
+$var reg 64 M readdata_MEM_WB [63:0] $end
+$var reg 64 N rs1_ID_EX [63:0] $end
+$var reg 64 O rs2_EX_MEM [63:0] $end
+$var reg 64 P rs2_ID_EX [63:0] $end
+$var reg 64 Q writedataWB [63:0] $end
+$var reg 1 R zeroEX $end
+$var reg 1 S zero_EX_MEM $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+xS
+xR
+bx Q
+bx P
+bx O
+bx N
+bx M
+b0 L
+bx K
+bx J
+bx I
+bx H
+bx G
+bx F
+bx E
+xD
+xC
+xB
+0A
+bx @
+bx ?
+x>
+bx =
+x<
+x;
+0:
+x9
+x8
+x7
+06
+x5
+x4
+03
+bx 2
+b0 1
+b0 0
+bx /
+x.
+x-
+0,
+bx +
+bx *
+bx )
+bx (
+bx '
+b0 &
+x%
+0$
+b0 #
+1"
+0!
+$end
+#5
+0R
+b0 )
+b0 (
+b0 F
+b0 Q
+b0 K
+b0 J
+b0 I
+b0 +
+09
+0D
+b0 G
+b0 O
+b0 *
+0S
+b0 E
+0-
+0;
+04
+07
+0B
+b0 H
+b0 P
+b0 N
+b0 ?
+b0 /
+b0 @
+0>
+b0 =
+b0 '
+b0 2
+0%
+0.
+0<
+05
+08
+0C
+b0 M
+1!
+#10
+0!
+#15
+b1010 K
+b10100 J
+1A
+b10 #
+b1000001000001010110011 /
+1!
+#20
+0!
+#25
+b11110 )
+b1010 (
+b1 =
+b101 H
+b1010 P
+b10100 N
+1C
+1!
+0"
+#30
+0!
+#35
+b1 &
+b101 G
+b1010 O
+b11110 *
+1B
+b1000000001000001000001100110011 /
+b1 @
+b10 =
+1!
+#40
+0!
+#45
+b100 &
+b1010 )
+b1 F
+b11110 Q
+b11 =
+b1000001100001110110011 /
+b10 @
+b1 '
+b110 H
+b1 ?
+b101 I
+b11110 +
+1D
+1!
+#50
+0!
+#55
+b11110 )
+b10 F
+b11 &
+b110 G
+b1010 *
+b1 E
+b100 '
+b111 H
+b10 ?
+b1000001110010000110011 /
+b11 @
+b100 =
+1!
+#60
+0!
+#65
+b10 &
+b11 F
+b1010 Q
+b101 =
+b1000001111010010110011 /
+b100 @
+b11 '
+b1000 H
+b11 ?
+b111 G
+b11110 *
+b10 E
+b110 I
+b1010 +
+1!
+#70
+0!
+#75
+b11110 Q
+b0 )
+b100 F
+b10 K
+b101 &
+b111 I
+b11110 +
+b1000 G
+b11 E
+b10 '
+b1001 H
+b100 ?
+b1000000001100001101010100110011 /
+b101 @
+b110 =
+1!
+#80
+0!
+#85
+b101 )
+b10 (
+b101 F
+b1111 1
+bx K
+b0 &
+1$
+b1 0
+b0 #
+b111 =
+b111100001000010110010011 /
+b110 @
+b101 '
+b1010 H
+b10 P
+b101 ?
+b1001 G
+b0 *
+b100 E
+b1000 I
+1!
+#90
+0!
+#95
+b0 Q
+b100011 )
+b1111 (
+b10101 F
+b1000 1
+b111 K
+b1100100 J
+1:
+x6
+0A
+b10 0
+b1001 I
+b0 +
+b1010 G
+b10 O
+b101 *
+b101 E
+b0 '
+b1011 H
+b1111 2
+bx P
+b110 ?
+1%
+b10010100011010000100011 /
+b111 @
+b1000 =
+1!
+#100
+0!
+#105
+b1101100 )
+b1000 (
+b1111 F
+b101 Q
+b11110 K
+13
+0:
+16
+1A
+b1 0
+b1001 =
+b100010100000011000000011 /
+b1000 @
+b1000 H
+b1000 2
+b111 P
+b1100100 N
+b111 ?
+1<
+x8
+0C
+b1011 G
+bx O
+b100011 *
+b10101 E
+b1010 I
+b101 +
+1!
+#110
+0!
+#115
+b100011 Q
+b10000 F
+b10 1
+b1010 K
+b1010 J
+b1 &
+0$
+1,
+03
+x6
+0A
+b11 0
+b1 #
+b1011 I
+b100011 +
+b1000 G
+b111 O
+b1101100 *
+b1111 E
+1;
+x7
+0B
+b1100 H
+b11110 P
+b1000 ?
+0<
+15
+18
+1C
+b1000010000000101100011 /
+b1001 @
+b1010 =
+1!
+#120
+0!
+#125
+1R
+b0 )
+b1010 (
+b1011 F
+b111 L
+b0 Q
+b0 1
+b0 K
+b0 J
+b0 &
+1$
+0,
+06
+1A
+b1 0
+b0 #
+b1011 =
+b11010010011 /
+b1010 @
+b1 '
+b10 H
+b10 2
+b1010 P
+b1010 N
+b1001 ?
+0%
+1.
+05
+x8
+0C
+b1100 G
+b11110 O
+b10000 E
+0;
+14
+17
+1B
+b1000 I
+b1101100 +
+x9
+0D
+1!
+#130
+0!
+#135
+b111 Q
+1>
+b0 L
+0R
+b0 (
+b1010 F
+b1 1
+b10100 K
+b1100 I
+b111 M
+19
+1D
+b10 G
+b1010 O
+b0 *
+1S
+b1011 E
+1-
+04
+x7
+0B
+b0 '
+b1101 H
+b0 2
+b0 P
+b0 N
+b1010 ?
+1%
+0.
+08
+1C
+b100000000011010010011 /
+b1011 @
+b1100 =
+1!
+#140
+0!
+#145
+b1 )
+b1 (
+b1100 F
+0>
+b0 Q
+b0 1
+bx K
+bx J
+0$
+0A
+b0 0
+b1011 =
+bx /
+b1100 @
+b1 2
+b10100 P
+b1011 ?
+b1101 G
+b0 O
+0S
+b1010 E
+0-
+07
+1B
+b10 I
+b0 +
+b0 M
+x9
+0D
+1!
+#150
+0!
+#155
+bx )
+bx (
+b1 1
+b10100 K
+b0 J
+1$
+1A
+b1 0
+b1101 I
+09
+1D
+b10100 O
+b1 *
+b1100 E
+bx H
+b0 2
+bx P
+bx N
+b1100 ?
+0%
+0C
+b100000000011010010011 /
+b1011 @
+b1100 =
+1!
+#160
+0!
+#165
+b1 )
+b1 (
+b1 Q
+b0 1
+bx K
+bx J
+0$
+0A
+b0 0
+b1101 =
+bx /
+b1100 @
+b1101 H
+b1 2
+b10100 P
+b0 N
+b1011 ?
+1%
+1C
+bx G
+bx O
+bx *
+0B
+b1 +
+1!
+#170
+0!
+#175
+bx Q
+bx )
+bx (
+bx I
+bx +
+0D
+b1101 G
+b10100 O
+b1 *
+1B
+bx H
+b0 2
+bx P
+bx N
+b1100 ?
+0%
+0C
+b1101 @
+b1110 =
+1!
+#180
+0!
+#185
+b1101 F
+b1 Q
+b1111 =
+b1110 @
+b1101 ?
+bx G
+bx O
+bx *
+0B
+b1101 I
+b1 +
+1D
+1!
+#190
+0!
+#195
+bx Q
+b1110 F
+bx I
+bx +
+0D
+b1101 E
+b1110 ?
+b1111 @
+b10000 =
+1!
+#200
+0!
+#205
+b1111 F
+b10001 =
+b10000 @
+b1111 ?
+b1110 E
+1!
+#210
+0!
+#215
+b10000 F
+b1111 E
+b10000 ?
+b10001 @
+b10010 =
+1!
+#220
+0!
+#225
+b10001 F
+b10011 =
+b10010 @
+b10001 ?
+b10000 E
+1!
+#230
+0!
+#235
+b10010 F
+b10001 E
+b10010 ?
+b10011 @
+b10100 =
+1!
+#240
+0!
+#245
+b10011 F
+b10101 =
+b10100 @
+b10011 ?
+b10010 E
+1!
+#250
+0!
+#255
+b10100 F
+b10011 E
+b10100 ?
+b10101 @
+b10110 =
+1!
+#260
+0!
+#265
+b10101 F
+b10111 =
+b10110 @
+b10101 ?
+b10100 E
+1!
+#270
+0!
+#275
+b10110 F
+b10101 E
+b10110 ?
+b10111 @
+b11000 =
+1!
+#280
+0!
+#285
+b10111 F
+b11001 =
+b11000 @
+b10111 ?
+b10110 E
+1!
+#290
+0!
+#295
+b11000 F
+b10111 E
+b11000 ?
+b11001 @
+b11010 =
+1!
+#300
+0!
+#305
+b11001 F
+b11011 =
+b11010 @
+b11001 ?
+b11000 E
+1!
+#310
+0!
+#315
+b11010 F
+b11001 E
+b11010 ?
+b11011 @
+b11100 =
+1!
+#320
+0!
+#325
+b11011 F
+b11101 =
+b11100 @
+b11011 ?
+b11010 E
+1!
+#330
+0!
+#335
+b11100 F
+b11011 E
+b11100 ?
+b11101 @
+b11110 =
+1!
+#340
+0!
+#345
+b11101 F
+b11111 =
+b11110 @
+b11101 ?
+b11100 E
+1!
+#350
+0!
